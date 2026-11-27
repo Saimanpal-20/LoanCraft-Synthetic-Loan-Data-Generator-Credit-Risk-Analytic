@@ -1,0 +1,3 @@
+"""
+LoanCraft Automated Test Suite
+"""
